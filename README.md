@@ -1,3 +1,3 @@
 # python-darslar
 
-PAythonda o'ragangan narsalarimizni jamlovchi repositor
+Paythonda o'ragangan narsalarimizni jamlovchi repositor
